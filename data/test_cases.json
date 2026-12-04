@@ -1,0 +1,44 @@
+[
+  {
+    "name": "1. Safe invoice",
+    "file": "safe_invoice.pdf",
+    "buyer_gstin": "27AAACM1234D1Z2",
+    "expected": "APPROVE"
+  },
+  {
+    "name": "2. Duplicate invoice",
+    "file": "duplicate_invoice.pdf",
+    "buyer_gstin": "29AABCO5678E1Z5",
+    "expected": "REJECT"
+  },
+  {
+    "name": "3. GST mismatch",
+    "file": "gst_mismatch_invoice.pdf",
+    "buyer_gstin": "24AACCB9012H1Z1",
+    "expected": "REVIEW"
+  },
+  {
+    "name": "4. Poor repayment history",
+    "file": "poor_repayment_invoice.pdf",
+    "buyer_gstin": "06AADCC3456K1ZM",
+    "expected": "REJECT"
+  },
+  {
+    "name": "5. Incomplete invoice (safe failure)",
+    "file": "incomplete_invoice.pdf",
+    "buyer_gstin": "",
+    "expected": "REVIEW"
+  },
+  {
+    "name": "6. Corrupted PDF (safe failure)",
+    "file": "corrupted_invoice.pdf",
+    "buyer_gstin": "",
+    "expected": "REVIEW"
+  },
+  {
+    "name": "7. Scanned invoice (OCR path)",
+    "file": "scanned_safe_invoice.pdf",
+    "buyer_gstin": "27AAACM1234D1Z2",
+    "expected": "REVIEW"
+  }
+]

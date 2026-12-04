@@ -1,0 +1,305 @@
+{
+  "_disclaimer": "MOCK DATA",
+  "vendors": {
+    "27AAKCS4821M1ZW": {
+      "vendor_name": "Sunrise Packaging Pvt Ltd",
+      "history": [
+        {
+          "invoice_no": "SPK-H01",
+          "amount": 198400,
+          "due_date": "2025-11-01",
+          "paid_date": "2025-10-30",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H02",
+          "amount": 301500,
+          "due_date": "2025-12-06",
+          "paid_date": "2025-12-06",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H03",
+          "amount": 142000,
+          "due_date": "2026-01-10",
+          "paid_date": "2026-01-05",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H04",
+          "amount": 275900,
+          "due_date": "2026-02-14",
+          "paid_date": "2026-02-13",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H05",
+          "amount": 225000,
+          "due_date": "2026-03-21",
+          "paid_date": "2026-03-21",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H06",
+          "amount": 260000,
+          "due_date": "2026-04-25",
+          "paid_date": "2026-04-22",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H07",
+          "amount": 210000,
+          "due_date": "2026-05-30",
+          "paid_date": "2026-05-30",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H08",
+          "amount": 245500,
+          "due_date": "2026-07-04",
+          "paid_date": "2026-06-30",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H09",
+          "amount": 190000,
+          "due_date": "2026-08-08",
+          "paid_date": "2026-08-07",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H10",
+          "amount": 285000,
+          "due_date": "2026-09-12",
+          "paid_date": "2026-09-12",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H11",
+          "amount": 232000,
+          "due_date": "2026-10-17",
+          "paid_date": "2026-10-15",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "SPK-H12",
+          "amount": 255000,
+          "due_date": "2026-11-21",
+          "paid_date": "2026-11-21",
+          "status": "PAID"
+        }
+      ]
+    },
+    "29AABCK7712F1ZK": {
+      "vendor_name": "Kaveri Textiles Pvt Ltd",
+      "history": [
+        {
+          "invoice_no": "KT-H01",
+          "amount": 510000,
+          "due_date": "2025-11-01",
+          "paid_date": "2025-11-01",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "KT-H02",
+          "amount": 462000,
+          "due_date": "2025-12-06",
+          "paid_date": "2025-12-04",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "KT-H03",
+          "amount": 498000,
+          "due_date": "2026-01-10",
+          "paid_date": "2026-01-14",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "KT-H04",
+          "amount": 530000,
+          "due_date": "2026-02-14",
+          "paid_date": "2026-02-13",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "KT-H05",
+          "amount": 475000,
+          "due_date": "2026-03-21",
+          "paid_date": "2026-03-21",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "KT-H06",
+          "amount": 505000,
+          "due_date": "2026-04-25",
+          "paid_date": "2026-04-22",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "KT-H07",
+          "amount": 520000,
+          "due_date": "2026-05-30",
+          "paid_date": "2026-05-30",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "KT-H08",
+          "amount": 488000,
+          "due_date": "2026-07-04",
+          "paid_date": "2026-07-02",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "KT-H09",
+          "amount": 515000,
+          "due_date": "2026-08-08",
+          "paid_date": "2026-08-08",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "KT-H10",
+          "amount": 470000,
+          "due_date": "2026-09-12",
+          "paid_date": "2026-09-11",
+          "status": "PAID"
+        }
+      ]
+    },
+    "33AAEFN3390Q1ZU": {
+      "vendor_name": "Northstar Components LLP",
+      "history": [
+        {
+          "invoice_no": "NSC-H01",
+          "amount": 350000,
+          "due_date": "2025-11-01",
+          "paid_date": "2025-11-01",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "NSC-H02",
+          "amount": 310000,
+          "due_date": "2025-12-06",
+          "paid_date": "2025-12-05",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "NSC-H03",
+          "amount": 330000,
+          "due_date": "2026-01-10",
+          "paid_date": "2026-01-13",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "NSC-H04",
+          "amount": 365000,
+          "due_date": "2026-02-14",
+          "paid_date": "2026-02-14",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "NSC-H05",
+          "amount": 298000,
+          "due_date": "2026-03-21",
+          "paid_date": "2026-03-19",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "NSC-H06",
+          "amount": 342000,
+          "due_date": "2026-04-25",
+          "paid_date": "2026-04-25",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "NSC-H07",
+          "amount": 320000,
+          "due_date": "2026-05-30",
+          "paid_date": "2026-05-29",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "NSC-H08",
+          "amount": 355000,
+          "due_date": "2026-07-04",
+          "paid_date": "2026-07-04",
+          "status": "PAID"
+        }
+      ]
+    },
+    "07AAHPD5521L1ZS": {
+      "vendor_name": "Delta Traders",
+      "history": [
+        {
+          "invoice_no": "DLT-H01",
+          "amount": 140000,
+          "due_date": "2025-11-01",
+          "paid_date": "2025-11-19",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "DLT-H02",
+          "amount": 155000,
+          "due_date": "2025-12-06",
+          "paid_date": "2025-12-06",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "DLT-H03",
+          "amount": 120000,
+          "due_date": "2026-01-10",
+          "paid_date": "2026-02-11",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "DLT-H04",
+          "amount": 160000,
+          "due_date": "2026-02-14",
+          "paid_date": null,
+          "status": "DEFAULTED"
+        },
+        {
+          "invoice_no": "DLT-H05",
+          "amount": 135000,
+          "due_date": "2026-03-21",
+          "paid_date": "2026-04-15",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "DLT-H06",
+          "amount": 150000,
+          "due_date": "2026-04-25",
+          "paid_date": "2026-06-05",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "DLT-H07",
+          "amount": 145000,
+          "due_date": "2026-05-30",
+          "paid_date": null,
+          "status": "DEFAULTED"
+        },
+        {
+          "invoice_no": "DLT-H08",
+          "amount": 130000,
+          "due_date": "2026-07-04",
+          "paid_date": "2026-07-04",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "DLT-H09",
+          "amount": 158000,
+          "due_date": "2026-08-08",
+          "paid_date": "2026-08-30",
+          "status": "PAID"
+        },
+        {
+          "invoice_no": "DLT-H10",
+          "amount": 142000,
+          "due_date": "2026-09-12",
+          "paid_date": "2026-09-17",
+          "status": "PAID"
+        }
+      ]
+    }
+  }
+}

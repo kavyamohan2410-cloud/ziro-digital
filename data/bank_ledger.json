@@ -1,0 +1,189 @@
+{
+  "_disclaimer": "SIMULATED bank ledger data",
+  "ledgers": {
+    "27AAKCS4821M1ZW": {
+      "months": [
+        {
+          "month": "2026-06",
+          "credits": 1250000,
+          "debits": 1020000,
+          "avg_balance": 420000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-07",
+          "credits": 1310000,
+          "debits": 1100000,
+          "avg_balance": 445000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-08",
+          "credits": 1190000,
+          "debits": 980000,
+          "avg_balance": 410000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-09",
+          "credits": 1280000,
+          "debits": 1050000,
+          "avg_balance": 430000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-10",
+          "credits": 1340000,
+          "debits": 1120000,
+          "avg_balance": 455000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-11",
+          "credits": 1300000,
+          "debits": 1080000,
+          "avg_balance": 440000,
+          "negative_balance_days": 0
+        }
+      ]
+    },
+    "29AABCK7712F1ZK": {
+      "months": [
+        {
+          "month": "2026-06",
+          "credits": 2400000,
+          "debits": 2050000,
+          "avg_balance": 610000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-07",
+          "credits": 2250000,
+          "debits": 2000000,
+          "avg_balance": 580000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-08",
+          "credits": 2500000,
+          "debits": 2150000,
+          "avg_balance": 640000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-09",
+          "credits": 2350000,
+          "debits": 2100000,
+          "avg_balance": 600000,
+          "negative_balance_days": 1
+        },
+        {
+          "month": "2026-10",
+          "credits": 2450000,
+          "debits": 2120000,
+          "avg_balance": 620000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-11",
+          "credits": 2380000,
+          "debits": 2080000,
+          "avg_balance": 605000,
+          "negative_balance_days": 0
+        }
+      ]
+    },
+    "33AAEFN3390Q1ZU": {
+      "months": [
+        {
+          "month": "2026-06",
+          "credits": 1700000,
+          "debits": 1450000,
+          "avg_balance": 380000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-07",
+          "credits": 1620000,
+          "debits": 1400000,
+          "avg_balance": 360000,
+          "negative_balance_days": 1
+        },
+        {
+          "month": "2026-08",
+          "credits": 1750000,
+          "debits": 1500000,
+          "avg_balance": 390000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-09",
+          "credits": 1680000,
+          "debits": 1470000,
+          "avg_balance": 370000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-10",
+          "credits": 1800000,
+          "debits": 1520000,
+          "avg_balance": 400000,
+          "negative_balance_days": 0
+        },
+        {
+          "month": "2026-11",
+          "credits": 1710000,
+          "debits": 1480000,
+          "avg_balance": 375000,
+          "negative_balance_days": 0
+        }
+      ]
+    },
+    "07AAHPD5521L1ZS": {
+      "months": [
+        {
+          "month": "2026-06",
+          "credits": 820000,
+          "debits": 790000,
+          "avg_balance": 60000,
+          "negative_balance_days": 4
+        },
+        {
+          "month": "2026-07",
+          "credits": 540000,
+          "debits": 610000,
+          "avg_balance": 20000,
+          "negative_balance_days": 9
+        },
+        {
+          "month": "2026-08",
+          "credits": 910000,
+          "debits": 880000,
+          "avg_balance": 45000,
+          "negative_balance_days": 6
+        },
+        {
+          "month": "2026-09",
+          "credits": 480000,
+          "debits": 560000,
+          "avg_balance": 10000,
+          "negative_balance_days": 12
+        },
+        {
+          "month": "2026-10",
+          "credits": 760000,
+          "debits": 770000,
+          "avg_balance": 30000,
+          "negative_balance_days": 7
+        },
+        {
+          "month": "2026-11",
+          "credits": 430000,
+          "debits": 520000,
+          "avg_balance": 8000,
+          "negative_balance_days": 14
+        }
+      ]
+    }
+  }
+}

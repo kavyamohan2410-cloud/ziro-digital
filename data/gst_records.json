@@ -1,0 +1,89 @@
+{
+  "_disclaimer": "MOCK DATA - not from the real GST portal",
+  "records": {
+    "27AAKCS4821M1ZW": {
+      "legal_name": "Sunrise Packaging Pvt Ltd",
+      "status": "ACTIVE",
+      "state_code": "27",
+      "returns_filed_on_time_last_6": 6,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "29AABCK7712F1ZK": {
+      "legal_name": "Kaveri Textiles Pvt Ltd",
+      "status": "ACTIVE",
+      "state_code": "29",
+      "returns_filed_on_time_last_6": 6,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "33AAEFN3390Q1ZU": {
+      "legal_name": "Northstar Components LLP",
+      "status": "ACTIVE",
+      "state_code": "33",
+      "returns_filed_on_time_last_6": 5,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "07AAHPD5521L1ZS": {
+      "legal_name": "Delta Traders",
+      "status": "ACTIVE",
+      "state_code": "07",
+      "returns_filed_on_time_last_6": 4,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "27AAACM1234D1Z2": {
+      "legal_name": "Meridian Retail Ltd",
+      "status": "ACTIVE",
+      "state_code": "27",
+      "returns_filed_on_time_last_6": 6,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "29AABCO5678E1Z5": {
+      "legal_name": "Orion Auto Parts Ltd",
+      "status": "ACTIVE",
+      "state_code": "29",
+      "returns_filed_on_time_last_6": 6,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "24AACCB9012H1Z1": {
+      "legal_name": "Bluewave Electronics Pvt Ltd",
+      "status": "ACTIVE",
+      "state_code": "24",
+      "returns_filed_on_time_last_6": 5,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "06AADCC3456K1ZM": {
+      "legal_name": "Cityline Distributors Pvt Ltd",
+      "status": "ACTIVE",
+      "state_code": "06",
+      "returns_filed_on_time_last_6": 6,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "07AAECH7890N1ZU": {
+      "legal_name": "Himalaya Foods Pvt Ltd",
+      "status": "ACTIVE",
+      "state_code": "07",
+      "returns_filed_on_time_last_6": 6,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "19AABCZ2468R1ZE": {
+      "legal_name": "Zenith Mart Pvt Ltd",
+      "status": "SUSPENDED",
+      "state_code": "19",
+      "returns_filed_on_time_last_6": 2,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "09AABCA1357J1ZQ": {
+      "legal_name": "Apex Wholesale Pvt Ltd",
+      "status": "CANCELLED",
+      "state_code": "09",
+      "returns_filed_on_time_last_6": 0,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    },
+    "27AABCS9753L1ZQ": {
+      "legal_name": "Shadow Exports Pvt Ltd",
+      "status": "HIGH_RISK",
+      "state_code": "27",
+      "returns_filed_on_time_last_6": 3,
+      "note": "MOCK record - fictional business, not from the real GST portal"
+    }
+  }
+}
