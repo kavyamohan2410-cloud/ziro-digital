@@ -108,6 +108,10 @@ This is why the "Duplicate" sample has a score of only 27 (APPROVE band) yet is 
 Push to GitHub → [share.streamlit.io](https://share.streamlit.io) → New app → pick the repo and `streamlit_app.py`.
 `packages.txt` installs Tesseract/Poppler automatically. Add `ANTHROPIC_API_KEY` under *Secrets* only if you want the LLM summary.
 
+<<<<<<< HEAD
 ## 9. Limitations (say these in the interview)
+=======
+## 9. Limitations 
+>>>>>>> origin/main
 Regex extraction only handles this invoice layout; mock data only; rate/limits are illustrative; the cash-flow probability is a hand-written
 simulation, not a trained model; duplicate DB is reloaded from JSON on each run.
