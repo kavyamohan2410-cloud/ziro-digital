@@ -1,0 +1,14 @@
+streamlit>=1.50
+pandas
+pdfplumber
+pypdf
+pdf2image
+pytesseract
+Pillow
+reportlab
+fastapi
+uvicorn
+python-multipart
+anthropic
+pytest
+httpx
